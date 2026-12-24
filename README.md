@@ -92,7 +92,7 @@ The project was developed as part of a team. This showcase describes the applica
 
 ## Project documentation
 
-[BookHere Documentation](https://github.com/dot-create/BookHere-documentation) is a separate public project documentation hub, built to make product guides easier to navigate and search.
+[BookHere Documentation](https://github.com/webpenter/bookhere-documentation) is a separate public project documentation hub, built to make product guides easier to navigate and search.
 
 ## About this repository
 
